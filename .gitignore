@@ -1,0 +1,9 @@
+target/
+models/
+logs/
+# node ids and accounts registered from this machine (written next to the deployment file)
+deployments/*.node-*.json
+__pycache__/
+*.part
+.DS_Store
+._*

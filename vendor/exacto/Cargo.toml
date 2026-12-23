@@ -1,0 +1,19 @@
+[package]
+name = "tinydecide-int"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Integer-only, no_std, bit-exact TinyDecide kernels"
+
+[dependencies]
+
+[lib]
+test = true
+
+[dev-dependencies]
+blake2 = "0.10"
+
+[profile.test]
+opt-level = 2
+
+[workspace]

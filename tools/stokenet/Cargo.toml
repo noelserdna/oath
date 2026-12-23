@@ -1,0 +1,19 @@
+[package]
+name = "stokenet"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.92"
+license = "Apache-2.0"
+description = "Minimal Stokenet client: test key, faucet, manifests with blobs, submit and receipt via the Gateway API."
+
+[dependencies]
+radix-transactions = "=1.4.0"
+radix-common = "=1.4.0"
+radix-engine-interface = "=1.4.0"
+ureq = { version = "2", features = ["json"] }
+serde_json = "1"
+hex = "0.4"
+getrandom = "0.2"
+
+[workspace]
+resolver = "3"

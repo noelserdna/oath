@@ -1,0 +1,16 @@
+Oath
+Copyright 2026 the Oath authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product uses TinyDecide (https://huggingface.co/TheREZOR/TinyDecide), a small typed decision model by its
+authors (TheREZOR), licensed under the Apache License, Version 2.0:
+  - vendor/tinydecide/ is an unmodified copy of the official TinyDecide Rust runtime (rust/ at commit
+    aa745b73a2db9a43bce731f0e8e5c90a6899fe2c); Oath uses its WordPiece tokenizer.
+  - node/src/encode.rs ports the request encoding of the official engine (TinyDecide::encode_request).
+  - The TinyDecide weights are NOT included. tools/fetch-model.sh downloads them from the same commit, and
+    tools/export_int.py converts them to integer blobs (models/int12). If you redistribute the weights or the
+    blobs derived from them, keep the TinyDecide license and this attribution.
+
+This product includes a pinned copy of Exacto (vendor/exacto, crate tinydecide-int), the integer TinyDecide engine,
+licensed under the Apache License, Version 2.0.

@@ -1,0 +1,78 @@
+[
+ {
+  "text": "Dear team, I wanted to give you a full update on the warehouse move before the weekend. The trucks are booked for Saturday morning at 6:30 and the first load will leave the old site around 7:15. We still need four more volunteers for the afternoon shift, so please reply if you can help. Parking at the new building is behind the main entrance, and the code for the side gate is 4471. Lunch will be provided by the Italian place on Market Street, and there will be vegetarian options. If anything breaks during the move, write it down on the damage sheet next to the loading bay.",
+  "q": {
+   "type": "noul",
+   "text": "The writer asks for volunteers for the afternoon shift of the warehouse move and explains where people should park at the new building."
+  }
+ },
+ {
+  "text": "Dear team, I wanted to give you a full update on the warehouse move before the weekend. The trucks are booked for Saturday morning at 6:30 and the first load will leave the old site around 7:15. We still need four more volunteers for the afternoon shift, so please reply if you can help. Parking at the new building is behind the main entrance, and the code for the side gate is 4471. Lunch will be provided by the Italian place on Market Street, and there will be vegetarian options. If anything breaks during the move, write it down on the damage sheet next to the loading bay.",
+  "q": {
+   "type": "choice",
+   "text": "Which team should handle this message first?",
+   "options": [
+    "logistics and transport",
+    "human resources",
+    "catering",
+    "security",
+    "finance"
+   ]
+  }
+ },
+ {
+  "text": "Dear team, I wanted to give you a full update on the warehouse move before the weekend. The trucks are booked for Saturday morning at 6:30 and the first load will leave the old site around 7:15. We still need four more volunteers for the afternoon shift, so please reply if you can help. Parking at the new building is behind the main entrance, and the code for the side gate is 4471. Lunch will be provided by the Italian place on Market Street, and there will be vegetarian options. If anything breaks during the move, write it down on the damage sheet next to the loading bay.",
+  "q": {
+   "type": "noul",
+   "text": "The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the"
+  }
+ },
+ {
+  "text": "Dear team, I wanted to give you a full update on the warehouse move before the weekend. The trucks are booked for Saturday morning at 6:30 and the first load will leave the old site around 7:15. We still need four more volunteers for the afternoon shift, so please reply if you can help. Parking at the new building is behind the main entrance, and the code for the side gate is 4471. Lunch will be provided by the Italian place on Market Street, and there will be vegetarian options. If anything breaks during the move, write it down on the damage sheet next to the loading bay.",
+  "q": {
+   "type": "span",
+   "text": "Extract the time when the first load leaves. The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the"
+  }
+ },
+ {
+  "text": "Dear team, I wanted to give you a full update on the warehouse move before the weekend. The trucks are booked for Saturday morning at 6:30 and the first load will leave the old site around 7:15. We still need four more volunteers for the afternoon shift, so please reply if you can help. Parking at the new building is behind the main entrance, and the code for the side gate is 4471. Lunch will be provided by the Italian place on Market Street, and there will be vegetarian options. If anything breaks during the move, write it down on the damage sheet next to the loading bay.",
+  "q": {
+   "type": "choice",
+   "text": "Which word describes the message best? The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team with the trucks the volunteers the parking the gate code the lunch and the damage sheet The writer of this message is planning a move of the warehouse and needs help from the team",
+   "options": [
+    "option a",
+    "option b",
+    "option c",
+    "option d",
+    "option e",
+    "option f",
+    "option g",
+    "option h",
+    "option i",
+    "option j",
+    "option k",
+    "option l",
+    "option m",
+    "option n",
+    "option o",
+    "option p",
+    "option q",
+    "option r",
+    "option s",
+    "option t",
+    "option u",
+    "option v",
+    "option w",
+    "option x",
+    "option y",
+    "option z",
+    "option A",
+    "option B",
+    "option C",
+    "option D",
+    "option E",
+    "option F"
+   ]
+  }
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "_comment": "Expected Blake2b-256 of the WASM code of each DecisionEngine package on Stokenet (the hash the engine itself stores as CodeHash, and the Gateway returns as code_hash_hex). Oath checks the deployed package against this before serving or watching, and refuses to start on a mismatch. The hash of a new build comes from tools/repro-build/build.sh; add the package here after publishing it. See docs/reproducible-build.md.",
+ "packages": {
+  "package_tdx_2_1ph09ngjsm4purxm0jh87eyhaupyqf9kk7m5794k6xa7y8wyvhlzngj": {
+   "deployment": "deployments/stokenet-v0.5.json",
+   "version": "0.5",
+   "code_hash": "91783df8672cf16eb10515835fa6e27835b01706792b96cace12668efb67caae",
+   "code_len": 420022,
+   "source": "blueprints/decision-engine/src/lib.rs and vendor/exacto/src (byte-identical to the sources the package was built from)",
+   "build": "non-portable build, as deployed: Rust 1.92.0 x86_64-unknown-linux-gnu, scrypto-compiler 1.4.0, blueprints/decision-engine/Cargo.lock. The code embeds the absolute paths of the build machine; tools/repro-build/build.sh as-deployed <root> reproduces it when the sources are staged at the original root (docs/reproducible-build.md)"
+  },
+  "package_tdx_2_1pkrvgat9errp67nrc57pfchq7qkvxhsf3fysu0mh7gd6hqgd0zttzd": {
+   "deployment": "v0.4 (single-operator node list, superseded by 0.5)",
+   "version": "0.4",
+   "code_hash": "f3f4fa2a39b4d68b00c046fac1d3e00f0637fc207f5ab88fb796b2a60c04e260",
+   "code_len": 404356,
+   "source": "not in this repository: hash taken from the ledger (Gateway), listed so that a 0.4 node can check it",
+   "build": "as 0.5 (path-dependent)"
+  }
+ },
+ "known_bad": {
+  "package_tdx_2_1p47dzycucdhw00dzc0jc96juhv4hzpu835sghcxmdstsclmjlnusjt": "the 0.4 code (f3f4fa2a...) published as 0.5 by mistake; never configured. oath deploy now refuses a package that is not the reproducible build of the current source"
+ },
+ "portable_reference": {
+  "decision-engine": {
+   "code_hash": "6af8e1c23a97c86e0e073ff1e1d8b47a15c79c54b874c5e88faaed8e5b134631",
+   "code_len": 419028,
+   "note": "tools/repro-build/build.sh portable: the same sources built independent of path and user. Not deployed anywhere; reference for the next deployment"
+  }
+ }
+}

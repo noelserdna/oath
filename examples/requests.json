@@ -1,0 +1,7 @@
+[
+ {"text": "Book a table for 4 at an Italian place near the station on Friday at 7:30", "q": {"type": "choice", "text": "Which app should handle this?", "options": ["reminders", "music", "calendar", "restaurants", "weather"]}},
+ {"text": "Book a table for 4 at an Italian place near the station on Friday at 7:30", "q": {"type": "noul", "text": "The message is urgent."}},
+ {"text": "Book a table for 4 at an Italian place near the station on Friday at 7:30", "q": {"type": "score", "text": "How positive is the tone?", "options": ["negative", "neutral", "positive"]}},
+ {"text": "Book a table for 4 at an Italian place near the station on Friday at 7:30", "q": {"type": "span", "text": "Extract the time."}},
+ {"text": "Proposal: grant 50,000 USDC from the DAO treasury to the Acme team to pay for a security audit of the bridge contracts over the next three months.", "q": {"type": "noul", "text": "This proposal requests funds"}}
+]

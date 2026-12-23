@@ -1,0 +1,22 @@
+{
+  "assign_secs": 20,
+  "badge": "resource_tdx_2_1t5crfenvgtr2khhnmpzlffcrejpdqtz4ef60hy4chtn8jf0st4dx46",
+  "component": "component_tdx_2_1cpfmgc3jpmqemunr0vtrsvzzfmksx727c2sjje3trsxuvfcur20u5y",
+  "done": [
+    "half0", "half1", "half2", "half3", "half4", "half5", "half6", "half7", "half8", "half9", "half10", "half11",
+    "half12", "half13", "half14", "half15", "half16", "half17", "half18", "half19", "half20", "half21", "half22",
+    "half23", "embed", "head", "words0", "words1", "words2", "words3", "words4", "words5", "words6", "words7",
+    "words8", "words9", "words10", "words11", "words12", "words13", "words14", "words15"
+  ],
+  "fast": true,
+  "from_version": 44283317,
+  "min_bond": "100",
+  "min_stake": "500",
+  "model_id": "a16fd5abfd8dde7364680584b2ee28faa8996785e9a741424b60381d8745de6c",
+  "node_fee": "5",
+  "nodes": "resource_tdx_2_1n27kch8ms3kydepd5yfuttl2whcs6jz2sek3jxxu53feqmmwq6mjtd",
+  "package": "package_tdx_2_1ph09ngjsm4purxm0jh87eyhaupyqf9kk7m5794k6xa7y8wyvhlzngj",
+  "respond_secs": 600,
+  "tickets": "resource_tdx_2_1nfj47ar5hjzc8shxdr7tyafxfakh69t94j6rsvwhsxl0nfh2uypkax",
+  "window_secs": 300
+}

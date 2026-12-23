@@ -1,0 +1,93 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+# Everything here runs without Stokenet: no keys, no transactions, no Gateway. The only network access is crates.io
+# and the pinned TinyDecide download from Hugging Face (checked by SHA-256, cached).
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  node:
+    name: node (build, tests, golden trace)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust toolchain (rust-toolchain.toml)
+        run: rustup toolchain install   # reads rust-toolchain.toml
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            node/target
+          key: node-${{ hashFiles('node/Cargo.lock', 'rust-toolchain.toml') }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: models-${{ hashFiles('tools/tinydecide.sha256', 'tools/int12.sha256', 'tools/calibration.json', 'tools/export_int.py') }}
+      - name: Weights (download, SHA-256, export, SHA-256)
+        run: tools/fetch-model.sh
+      - name: Build
+        run: cd node && cargo build --release --locked
+      - name: Tests
+        run: cd node && cargo test --release --locked
+      - name: model_id of the v0.5 deployment
+        run: test "$(node/target/release/oath model-id)" = a16fd5abfd8dde7364680584b2ee28faa8996785e9a741424b60381d8745de6c
+      - name: Golden trace
+        run: node/target/release/oath golden-check
+
+  exacto:
+    name: vendored engine tests
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install   # reads rust-toolchain.toml
+      - name: Tests (self-contained; the ones that need weights skip)
+        run: cd vendor/exacto && cargo test --release --locked
+
+  # The heaviest job: scrypto-test pulls in the whole Radix Engine (about 20 minutes to compile on 2 cores), then the
+  # tests run the real weights in the simulator for about 4 minutes. Worth it: they are the only check that the
+  # contract's WASM gives the same hashes as the native engine, honest answers and lies included.
+  blueprint:
+    name: blueprint (Radix Engine simulator)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install   # reads rust-toolchain.toml
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            blueprints/decision-engine/target
+          key: blueprint-${{ hashFiles('blueprints/decision-engine/Cargo.lock', 'rust-toolchain.toml') }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: models-${{ hashFiles('tools/tinydecide.sha256', 'tools/int12.sha256', 'tools/calibration.json', 'tools/export_int.py') }}
+      - name: Weights
+        run: tools/fetch-model.sh
+      - name: Simulator tests (crank, fast mode honest and lies, refusals)
+        run: cd blueprints/decision-engine && cargo test --release --locked --test engine -- --test-threads 2
+
+  repro:
+    name: reproducible build (portable hash)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install   # reads rust-toolchain.toml
+      - name: Build and compare with node/code-identity.json portable_reference
+        run: tools/repro-build/build.sh portable

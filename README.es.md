@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Oath: respuestas de IA rápidas en Radix, juradas con una fianza. Confía, pero verifica un paso." width="100%">
+  <img src="assets/banner.jpg" alt="An amber wax seal on an ink-blue contract, with a row of steps and exactly one step checked" width="100%">
+  <br><img src="assets/banner.svg" alt="Oath: respuestas de IA rápidas en Radix, juradas con una fianza. Confía, pero verifica un paso." width="100%">
 </p>
 
 <p align="center">

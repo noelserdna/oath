@@ -28,6 +28,11 @@ desplegado en Stokenet.
 
 > *Confía, pero verifica un paso.*
 
+
+> **En mainnet de Radix.** Un clasificador de sentimiento se ejecuta *dentro* de un contrato inteligente en mainnet de
+> Radix, en una transacción (~0,35 XRD), con el mismo enfoque entero que este motor. Pruébalo con tu Radix Wallet:
+> **[ia.aprendescrypto.com](https://ia.aprendescrypto.com)** · el artículo (ES/EN) está enlazado allí.
+
 ## Por qué
 
 Ejecutar un modelo dentro de un contrato es posible: `DecisionEngine` lo hace con un *crank*, un paso del modelo por

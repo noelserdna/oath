@@ -28,6 +28,11 @@ v0.5, live on Stokenet.
 
 > *Trust, but verify one step.*
 
+
+> **Live on Radix mainnet.** A sentiment classifier runs *inside* a smart contract on Radix mainnet, in one
+> transaction (~0.35 XRD), with the same integer approach as this engine. Try it with your Radix Wallet:
+> **[ia.aprendescrypto.com](https://ia.aprendescrypto.com)** · the paper (EN/ES) is linked there.
+
 ## Why
 
 Running a model inside a contract is possible: `DecisionEngine` does it with a *crank*, one model step per
